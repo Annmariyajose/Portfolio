@@ -1,7 +1,7 @@
 
   # Personal Portfolio Website
 
-  This is a code bundle for Personal Portfolio Website. The original project is available at https://www.figma.com/design/m7Bt89La56gzIxeq37QTei/Personal-Portfolio-Website.
+  A modern full-stack portfolio built with React.js and Node.js featuring dynamic content rendering, RESTful APIs, secure contact form handling, and backend validation. Designed with responsive UI/UX principles to showcase real-world application architecture and scalable development practices.
 
   ## Running the code
 
